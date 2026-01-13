@@ -1,5 +1,26 @@
+# Virtual environments
 venv/
+.venv/
+.venv_f/
+env/
+ENV/
+
+# Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Environment variables
 .env
-data/memory_store.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pip cache
+pip_cache/
