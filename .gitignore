@@ -24,3 +24,6 @@ Thumbs.db
 
 # Pip cache
 pip_cache/
+
+# Data
+data/memory_store.json
